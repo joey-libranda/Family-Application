@@ -1,0 +1,480 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Welcome Section -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="INTRODUCING"
+            android:fontFamily="@font/nunito"
+            android:textSize="17sp"
+            android:textColor="#000000"
+            android:textFontWeight="600"
+            android:layout_gravity="center"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="-10dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ALVA - LIBRANDA"
+            android:fontFamily="@font/paytone"
+            android:textSize="30sp"
+            android:textColor="#31326F"
+            android:textFontWeight="800"
+            android:layout_gravity="center"
+            android:layout_marginBottom="-12dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="FAMILY"
+            android:fontFamily="@font/paytone"
+            android:textSize="18sp"
+            android:textColor="#000000"
+            android:textFontWeight="600"
+            android:layout_gravity="center"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Banner -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="250dp"
+            android:background="@drawable/family_portrait"
+            android:gravity="center"
+            android:layout_marginBottom="24dp">
+        </LinearLayout>
+
+        <!-- Radio Buttons for Gender Type -->
+        <RadioGroup
+            android:id="@+id/genderTypeGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="24dp">
+
+            <RadioButton
+                android:id="@+id/rbMale"
+                android:layout_width="0dp"
+                android:layout_height="80dp"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:background="@drawable/rb_male"
+                android:button="@null"
+                android:layout_marginEnd="8dp"/>
+
+            <RadioButton
+                android:id="@+id/rbFemale"
+                android:layout_width="0dp"
+                android:layout_height="80dp"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:background="@drawable/rb_female"
+                android:button="@null"
+                android:layout_marginStart="8dp"/>
+        </RadioGroup>
+
+        <!-- Family Member List Header -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Family Member"
+            android:fontFamily="@font/paytone"
+            android:textSize="25sp"
+            android:textColor="#637AB9"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Parents"
+            android:fontFamily="@font/inter"
+            android:textSize="18sp"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:background="#4FB7B3"
+            android:padding="6dp"
+            android:layout_marginBottom="13dp"/>
+
+        <!-- Family Members with Checkboxes -->
+
+        <!-- Father -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:background="#F5F5F5"
+            android:padding="12dp"
+            android:layout_marginBottom="8dp">
+
+            <View
+                android:layout_width="130dp"
+                android:layout_height="130dp"
+                android:background="@drawable/png_father"
+                android:layout_marginEnd="12dp"/>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:layout_gravity="center_vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Benigno B. Libranda"
+                    android:fontFamily="@font/inter"
+                    android:textSize="18sp"
+                    android:textFontWeight="800"
+                    android:textColor="#000000"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Father"
+                    android:fontFamily="@font/instrument"
+                    android:textFontWeight="800"
+                    android:textSize="15sp"
+                    android:textColor="#637AB9"/>
+            </LinearLayout>
+
+            <CheckBox
+                android:id="@+id/cbFather"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:theme="@style/CheckBoxStyle"/>
+        </LinearLayout>
+
+        <!-- Mother -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:background="#F5F5F5"
+            android:padding="12dp"
+            android:layout_marginBottom="8dp">
+
+            <View
+                android:layout_width="130dp"
+                android:layout_height="130dp"
+                android:background="@drawable/png_mother"
+                android:layout_marginEnd="12dp"/>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:layout_gravity="center_vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Dolores A. Libranda"
+                    android:fontFamily="@font/inter"
+                    android:textSize="18sp"
+                    android:textFontWeight="800"
+                    android:textColor="#000000"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Mother"
+                    android:fontFamily="@font/instrument"
+                    android:textFontWeight="800"
+                    android:textSize="15sp"
+                    android:textColor="#637AB9"/>
+            </LinearLayout>
+
+            <CheckBox
+                android:id="@+id/cbMother"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:theme="@style/CheckBoxStyle"/>
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Siblings"
+            android:fontFamily="@font/inter"
+            android:textSize="18sp"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:background="#4FB7B3"
+            android:padding="6dp"
+            android:layout_marginBottom="13dp"/>
+
+        <!-- 1st Eldest Son -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:background="#F5F5F5"
+            android:padding="12dp"
+            android:layout_marginBottom="8dp">
+
+            <View
+                android:layout_width="130dp"
+                android:layout_height="130dp"
+                android:background="@drawable/png_1stson"
+                android:layout_marginEnd="12dp"/>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:layout_gravity="center_vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Kent A. Libranda"
+                    android:fontFamily="@font/inter"
+                    android:textSize="18sp"
+                    android:textFontWeight="800"
+                    android:textColor="#000000"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="1st Eldest Son"
+                    android:fontFamily="@font/instrument"
+                    android:textFontWeight="800"
+                    android:textSize="15sp"
+                    android:textColor="#637AB9"/>
+            </LinearLayout>
+
+            <CheckBox
+                android:id="@+id/cb1stSon"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:theme="@style/CheckBoxStyle"/>
+        </LinearLayout>
+
+        <!-- 2nd Eldest Son -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:background="#F5F5F5"
+            android:padding="12dp"
+            android:layout_marginBottom="8dp">
+
+            <View
+                android:layout_width="130dp"
+                android:layout_height="130dp"
+                android:background="@drawable/png_2ndson"
+                android:layout_marginEnd="12dp"/>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:layout_gravity="center_vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Ian A. Libranda"
+                    android:fontFamily="@font/inter"
+                    android:textSize="18sp"
+                    android:textFontWeight="800"
+                    android:textColor="#000000"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="2nd Eldest Son"
+                    android:fontFamily="@font/instrument"
+                    android:textFontWeight="800"
+                    android:textSize="15sp"
+                    android:textColor="#637AB9"/>
+            </LinearLayout>
+
+            <CheckBox
+                android:id="@+id/cb2ndSon"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:theme="@style/CheckBoxStyle"/>
+        </LinearLayout>
+
+        <!-- 3nd Eldest Son -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:background="#F5F5F5"
+            android:padding="12dp"
+            android:layout_marginBottom="8dp">
+
+            <View
+                android:layout_width="130dp"
+                android:layout_height="130dp"
+                android:background="@drawable/png_3rdson"
+                android:layout_marginEnd="12dp"/>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:layout_gravity="center_vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Neil A. Libranda"
+                    android:fontFamily="@font/inter"
+                    android:textSize="18sp"
+                    android:textFontWeight="800"
+                    android:textColor="#000000"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="3rd Eldest Son"
+                    android:fontFamily="@font/instrument"
+                    android:textFontWeight="800"
+                    android:textSize="15sp"
+                    android:textColor="#637AB9"/>
+            </LinearLayout>
+
+            <CheckBox
+                android:id="@+id/cb3rdSon"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:theme="@style/CheckBoxStyle"/>
+        </LinearLayout>
+
+        <!-- Sister -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:background="#F5F5F5"
+            android:padding="12dp"
+            android:layout_marginBottom="8dp">
+
+            <View
+                android:layout_width="130dp"
+                android:layout_height="130dp"
+                android:background="@drawable/png_daughter"
+                android:layout_marginEnd="12dp"/>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:layout_gravity="center_vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Iris A. Libranda"
+                    android:fontFamily="@font/inter"
+                    android:textSize="18sp"
+                    android:textFontWeight="800"
+                    android:textColor="#000000"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Sole Daughter"
+                    android:fontFamily="@font/instrument"
+                    android:textFontWeight="800"
+                    android:textSize="15sp"
+                    android:textColor="#637AB9"/>
+            </LinearLayout>
+
+            <CheckBox
+                android:id="@+id/cbDaughter"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:theme="@style/CheckBoxStyle"/>
+        </LinearLayout>
+
+        <!-- Youngest Child -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:background="#F5F5F5"
+            android:padding="12dp"
+            android:layout_marginBottom="24dp">
+
+            <View
+                android:layout_width="130dp"
+                android:layout_height="130dp"
+                android:background="@drawable/png_youngest"
+                android:layout_marginEnd="12dp"/>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:layout_gravity="center_vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Joey A. Libranda"
+                    android:fontFamily="@font/inter"
+                    android:textSize="18sp"
+                    android:textFontWeight="800"
+                    android:textColor="#000000"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Youngest Son"
+                    android:fontFamily="@font/instrument"
+                    android:textFontWeight="800"
+                    android:textSize="15sp"
+                    android:textColor="#637AB9"/>
+            </LinearLayout>
+
+            <CheckBox
+                android:id="@+id/cbYoungest"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:theme="@style/CheckBoxStyle"/>
+        </LinearLayout>
+
+        <!-- Submit Button -->
+        <Button
+            android:id="@+id/btnSubmit"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="SUBMIT"
+            android:fontFamily="@font/paytone"
+            android:textSize="19sp"
+            android:textFontWeight="800"
+            android:textColor="#000000"
+            android:backgroundTint="#A8FBD3"
+            android:layout_marginBottom="16dp"/>
+
+    </LinearLayout>
+</ScrollView>
